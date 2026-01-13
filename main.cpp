@@ -14,6 +14,7 @@
 #include "SQUARE.h"
 using namespace std;
 
+// Defining the length of the header
 const int header_length = 52;
 
 int main ()
