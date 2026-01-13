@@ -10,7 +10,7 @@
 #include<iostream>
 #include<string>
 #include "UI.h"
-using namespace std; // For now, guna je ni dulu
+using namespace std;
 
 void PrintDoubleLines( int length )
 {
