@@ -15,7 +15,13 @@ principle of "separation of concerns", such that
 2.  `SQUARE.h` focuses solely on printing the square step by step.  
 
    This modular approach not only makes the code more organized but also shows how you can write maintainable C++ code,
-even for a small project like this.  I hope you enjoy exploring this small project as much as I enjoyed creating it!
-Feel free to learn from it and have fun experimenting with C++ on your own. 💖
+even for a small project like this.
+
+   I hope you enjoy exploring this small project as much as I enjoyed creating it!
+Feel free to learn from it and have fun experimenting with C++ on your own.
+
+Side Note : This project prints hollow squares of small, fixed sizes ( from 3 
+x 3 up to 15 x 15 only ) for learning purposes.
+
 
 **License: All rights reserved. Please do not copy or reuse this code without permission.  
