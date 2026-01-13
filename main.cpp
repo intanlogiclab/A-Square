@@ -1,13 +1,11 @@
 
 /*******************************************************************************
- 
  * File Name   : main.cpp
  * Project     : Basic Geometry Shapes
  * Description : Entry point of the program.
  *               Coordinates UI display and square generation.
  * Author      : Intan Suraya
  * Date        : 13 January 2026
- 
 *******************************************************************************/
 
 #include<iostream>
