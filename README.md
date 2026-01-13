@@ -20,8 +20,8 @@ even for a small project like this.
    I hope you enjoy exploring this small project as much as I enjoyed creating it!
 Feel free to learn from it and have fun experimenting with C++ on your own.
 
-Side Note : This project prints hollow squares of small, fixed sizes ( from 3 
-x 3 up to 15 x 15 only ) for learning purposes.
+---------------------------------------------
 
+Side Note : This program is designed for small square sizes ( from 3x3 up to 15x15 only) for learning purposes. Printing very large squares may misalign the header and footer.
 
 **License: All rights reserved. Please do not copy or reuse this code without permission.  
