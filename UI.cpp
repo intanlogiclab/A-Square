@@ -1,12 +1,10 @@
 
 /*******************************************************************************
- 
  * File Name   : UI.cpp
  * Description : Implementation of console UI helper functions.
  *               Handles headers, footers, titles, and formatted text output.
  * Author      : Intan Suraya
  * Date        : 13 January 2026
- 
  ******************************************************************************/
 
 #include<iostream>
@@ -22,6 +20,7 @@ void PrintDoubleLines( int length )
 
 void PrintTitle( string title, int length )
 {
+    // Find the length of the title
     int len = title.length();
     
     // Print the title ( left-aligned )
@@ -58,7 +57,7 @@ void PrintDescriptions( int length )
         " 2. Generated using functions and nested for-loops "
     };
     
-    // Print the contents on the screen
+    // Print the descriptions on the screen
     for( int i=0; i<total_lines; i++ )
     {
         cout<<contents[i]<<endl;
