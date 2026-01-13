@@ -1,14 +1,11 @@
 
 /*******************************************************************************
- 
  * File Name   : SQUARE.cpp
  * Description : Implementation of functions in SQUARE.h to generate a hollow
  *               square pattern using nested loops and conditional logic.
  * Author      : Intan Suraya
  * Date        : 13 January 2026
- 
  ******************************************************************************/
-
 
 #include<iostream>
 #include "SQUARE.h"
@@ -53,7 +50,6 @@ void PrintStars( int row_number, int total_rows, int square_width )
 		}
 	}
 }
-
 
 void PrintSquare()
 {
